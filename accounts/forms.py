@@ -7,6 +7,6 @@ from .models import Profile
 class RegistrationForm(UserCreationForm):
     role = forms.ChoiceField(label='Роль', choices=Profile.ROLE_CHOICES)
 
-    class Meta:
+    class Meta: 
         model = User
         fields = ['username', 'password1', 'password2', 'role']
